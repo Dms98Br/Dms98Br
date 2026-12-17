@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="540" viewBox="0 0 1000 540" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif">
+<style>
+  .pulse{animation:p 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+  @keyframes p{0%,100%{opacity:1}50%{opacity:.35}}
+  .caret{animation:c 1.1s steps(1) infinite}
+  @keyframes c{50%{opacity:0}}
+  .rise{animation:r .9s cubic-bezier(.2,.8,.2,1) both}
+  .d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+  @keyframes r{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.pulse,.caret,.rise{animation:none}}
+</style>
+<defs>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="frost" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="22"/></filter>
+  <filter id="drop" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000" flood-opacity="0.55"/></filter>
+  <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0.055"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.11"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  
+</defs>
+<clipPath id="frame"><rect width="1000" height="540" rx="28"/></clipPath>
+<g clip-path="url(#frame)">
+<g id="wp"><rect width="1000" height="540" fill="#090d1f"/><g filter="url(#soft)"><circle cx="120" cy="108" r="550" fill="#2747ff" opacity="0.6"/><circle cx="850" cy="81" r="500" fill="#7c3aed" opacity="0.5"/><circle cx="750" cy="513" r="550" fill="#f97316" opacity="0.28"/><circle cx="200" cy="513" r="450" fill="#06b6d4" opacity="0.35"/></g></g>
+<clipPath id="mb"><rect x="0" y="0" width="1000" height="32" rx="0"/></clipPath>
+<g clip-path="url(#mb)"><use href="#wp" filter="url(#frost)"/><rect x="0" y="0" width="1000" height="32" fill="#121a36" opacity="0.42"/><rect x="0" y="0" width="1000" height="32" fill="url(#sheen)"/></g>
+<rect x="0.5" y="0.5" width="999" height="31" rx="-0.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+<text x="22" y="21" font-size="13.5" font-weight="800" fill="#eef1fb">DMS</text>
+<text x="70" y="21" font-size="13" font-weight="500" fill="#eef1fb" opacity=".8" word-spacing="14">Sobre  Produtos  Experiência  Stack  Contato</text>
+<circle class="pulse" cx="804" cy="16" r="4.5" fill="#22c55e"/>
+<text x="978" y="21" text-anchor="end" font-size="13" font-weight="500" fill="#eef1fb" opacity=".8">Disponível · Marília, SP</text>
+<rect x="56" y="70" width="888" height="420" rx="26" fill="#090d1f" filter="url(#drop)"/><clipPath id="win"><rect x="56" y="70" width="888" height="420" rx="26"/></clipPath>
+<g clip-path="url(#win)"><use href="#wp" filter="url(#frost)"/><rect x="56" y="70" width="888" height="420" fill="#121a36" opacity="0.6"/><rect x="56" y="70" width="888" height="420" fill="url(#sheen)"/></g>
+<rect x="56.5" y="70.5" width="887" height="419" rx="25.5" fill="none" stroke="url(#rim)" stroke-width="1.2"/>
+<g clip-path="url(#win)"><rect x="56" y="70" width="210" height="420" fill="#0c1228" opacity="0.55"/>
+<rect x="266" y="70" width="1" height="420" fill="#ffffff" opacity="0.1"/></g>
+<circle cx="82" cy="98" r="6.5" fill="#ff5f57"/><circle cx="82" cy="98" r="6" fill="none" stroke="#000" stroke-opacity=".12"/><circle cx="102" cy="98" r="6.5" fill="#febc2e"/><circle cx="102" cy="98" r="6" fill="none" stroke="#000" stroke-opacity=".12"/><circle cx="122" cy="98" r="6.5" fill="#28c840"/><circle cx="122" cy="98" r="6" fill="none" stroke="#000" stroke-opacity=".12"/>
+<text x="605.0" y="103" text-anchor="middle" font-size="13" font-weight="600" fill="#aab3cc">sobre — danielmoyasilva.vercel.app</text>
+<text x="78" y="162" font-size="11" font-weight="600" fill="#6f7a96">Favoritos</text><rect x="68" y="176" width="186" height="28" rx="9" fill="#5c78ff" opacity=".16"/><circle cx="86" cy="190" r="4" fill="#5c78ff"/><text x="100" y="194.5" font-size="13.5" font-weight="600" fill="#eef1fb">Sobre</text><circle cx="86" cy="220" r="4" fill="#6f7a96"/><text x="100" y="224.5" font-size="13.5" font-weight="500" fill="#aab3cc">Produtos</text><circle cx="86" cy="250" r="4" fill="#6f7a96"/><text x="100" y="254.5" font-size="13.5" font-weight="500" fill="#aab3cc">Experiência</text><circle cx="86" cy="280" r="4" fill="#6f7a96"/><text x="100" y="284.5" font-size="13.5" font-weight="500" fill="#aab3cc">Stack</text><circle cx="86" cy="310" r="4" fill="#6f7a96"/><text x="100" y="314.5" font-size="13.5" font-weight="500" fill="#aab3cc">Contato</text><text x="78" y="342" font-size="11" font-weight="600" fill="#6f7a96">Produtos que criei</text><rect x="80" y="364" width="12" height="12" rx="4" fill="#f59e0b"/><text x="100" y="374.5" font-size="13.5" font-weight="500" fill="#aab3cc">CargoBit</text><rect x="80" y="394" width="12" height="12" rx="4" fill="#22c55e"/><text x="100" y="404.5" font-size="13.5" font-weight="500" fill="#aab3cc">PairMoney</text><rect x="80" y="424" width="12" height="12" rx="4" fill="#8b5cf6"/><text x="100" y="434.5" font-size="13.5" font-weight="500" fill="#aab3cc">Persevera</text>
+
+<g class="rise d1"><text x="310" y="178" font-size="12" font-weight="700" letter-spacing="1.6" fill="#5c78ff">DESENVOLVEDOR FRONT-END · BASE FULL STACK</text></g>
+<g class="rise d2"><text x="307" y="246" font-size="62" font-weight="800" letter-spacing="-2.4" fill="#eef1fb">Daniel <tspan font-weight="300" letter-spacing="-1.8">Moya</tspan></text>
+<text x="308" y="306" font-family="'New York', 'Iowan Old Style', Georgia, 'Times New Roman', serif" font-style="italic" font-size="56" fill="#eef1fb">da Silva<tspan class="caret" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-style="normal" font-weight="200" fill="#5c78ff" dx="4">|</tspan></text></g>
+<g class="rise d3"><text x="310" y="352" font-size="16.5" fill="#aab3cc"><tspan font-weight="650" fill="#eef1fb">React, Next.js e TypeScript</tspan> · do front ao banco de dados</text>
+<text x="310" y="378" font-size="14.5" fill="#aab3cc">Front-end na SolverSys · Criador do CargoBit, do PairMoney e do Persevera</text></g>
+<g class="rise d4">
+<rect x="310" y="404" width="132" height="40" rx="20" fill="#5c78ff"/>
+<text x="376" y="429" text-anchor="middle" font-size="14.5" font-weight="650" fill="#ffffff">Fale comigo</text>
+<rect x="454.5" y="404.5" width="139" height="39" rx="19.5" fill="none" stroke="#eef1fb" stroke-opacity=".35"/>
+<text x="524" y="429" text-anchor="middle" font-size="14.5" font-weight="650" fill="#eef1fb">Ver portfólio ↗</text>
+</g>
+</g>
+</svg>
